@@ -1,20 +1,6 @@
 {
- "updated": "2026-11-28T18:45:20.486776Z",
+ "updated": "2026-11-29T19:05:45.759229Z",
  "events": [
-  {
-   "ticker": "SNYNF",
-   "company": "Sanofi",
-   "type": "Primary completion",
-   "confirmed": false,
-   "stage": "Phase 3",
-   "drug": "Yellow fever vaccine (live), Yellow fever vaccine (live)",
-   "indication": "Yellow Fever Immunization",
-   "date": "2026-11-28",
-   "precision": "day",
-   "title": "A Phase III Control Study of the Safety and Immunogenicity of vYF in Pediatric Population",
-   "source": "https://clinicaltrials.gov/study/NCT07103148",
-   "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
-  },
   {
    "ticker": "PFE",
    "company": "Pfizer Inc",
@@ -1598,34 +1584,6 @@
    "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
   },
   {
-   "ticker": "AQST",
-   "company": "Aquestive Therapeutics, Inc.",
-   "type": "PDUFA",
-   "confirmed": true,
-   "stage": "FDA decision",
-   "drug": "",
-   "indication": "",
-   "date": "2027-03-29",
-   "precision": "day",
-   "title": " 11 to the product&#8217;s label. The NDA has a Prescription Drug User Fee Act (PDUFA) target action date of March 29, 2027",
-   "source": "https://www.sec.gov/Archives/edgar/data/1398733/000139873326000056/etonaquestivelibervantpr.htm",
-   "note": "From an 8-K filing. Check the filing for the drug and indication."
-  },
-  {
-   "ticker": "ETON",
-   "company": "Eton Pharmaceuticals, Inc.",
-   "type": "PDUFA",
-   "confirmed": true,
-   "stage": "FDA decision",
-   "drug": "",
-   "indication": "",
-   "date": "2027-03-29",
-   "precision": "day",
-   "title": " 11 to the product&#8217;s label. The NDA has a Prescription Drug User Fee Act (PDUFA) target action date of March 29, 2027",
-   "source": "https://www.sec.gov/Archives/edgar/data/1710340/000143774926032600/ex_1025429.htm",
-   "note": "From an 8-K filing. Check the filing for the drug and indication."
-  },
-  {
    "ticker": "ATRA",
    "company": "Atara Biotherapeutics, Inc.",
    "type": "PDUFA",
@@ -2310,6 +2268,20 @@
    "title": "for the treatment of immunoglobulin G4-related disease (IgG4-RD) and assigned a PDUFA target action date of May 27, 2027",
    "source": "https://www.sec.gov/Archives/edgar/data/1802768/000180276826000026/rprx-20260930rpplcpressxre.htm",
    "note": "From an 8-K filing. Check the filing for the drug and indication."
+  },
+  {
+   "ticker": "AZN",
+   "company": "Astrazeneca Plc",
+   "type": "Primary completion",
+   "confirmed": false,
+   "stage": "Phase 3",
+   "drug": "laroprovstat/rosuvastatin 1, laroprovstat/rosuvastatin 2",
+   "indication": "Hypercholesterolaemia",
+   "date": "2027-05-28",
+   "precision": "day",
+   "title": "A Phase III Study to Assess the Effect of FDC Laroprovstat/Rosuvastatin Compared With Rosuvastatin on LDL-C in Patients With Hypercholesterolaemia",
+   "source": "https://clinicaltrials.gov/study/NCT07619118",
+   "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
   },
   {
    "ticker": "BMRN",
