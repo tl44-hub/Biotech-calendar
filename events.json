@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-04T19:39:51.068042Z",
+ "updated": "2026-12-05T19:11:02.951851Z",
  "events": [
-  {
-   "ticker": "PFE",
-   "company": "Pfizer Inc",
-   "type": "Primary completion",
-   "confirmed": false,
-   "stage": "Phase 3",
-   "drug": "VLA15, Placebo",
-   "indication": "Lyme Disease",
-   "date": "2026-12-04",
-   "precision": "day",
-   "title": "A Study to Learn About the Safety, Tolerability, and Immunogenicity of a Fifth Dose of 6-Valent OspA-Based Lyme Disease Vaccine",
-   "source": "https://clinicaltrials.gov/study/NCT07500506",
-   "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
-  },
   {
    "ticker": "VNDA",
    "company": "Vanda Pharmaceuticals Inc.",
