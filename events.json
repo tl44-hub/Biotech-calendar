@@ -1,34 +1,6 @@
 {
- "updated": "2026-12-12T04:02:27.660545Z",
+ "updated": "2026-12-13T02:40:38.536007Z",
  "events": [
-  {
-   "ticker": "VNDA",
-   "company": "Vanda Pharmaceuticals Inc.",
-   "type": "PDUFA",
-   "confirmed": true,
-   "stage": "FDA decision",
-   "drug": "",
-   "indication": "",
-   "date": "2026-12-12",
-   "precision": "day",
-   "title": "xpected in Q4 2026 &#8226; Quimilza TM BLA for GPP under review by the FDA&#59; PDUFA target action date of December 12, 2026",
-   "source": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026067886/vnda8-k10282026exhibit991.htm",
-   "note": "From an 8-K filing. Check the filing for the drug and indication."
-  },
-  {
-   "ticker": "ANAB",
-   "company": "ANAPTYSBIO, INC",
-   "type": "PDUFA",
-   "confirmed": true,
-   "stage": "FDA decision",
-   "drug": "",
-   "indication": "",
-   "date": "2026-12-12",
-   "precision": "day",
-   "title": "ected in 2028 Vanda Quimilza (imsidolimab) Financial Collaboration &#x2022; FDA target action date (PDUFA) of December 12, 2026",
-   "source": "https://www.sec.gov/Archives/edgar/data/1370053/000119312526458461/anab-ex99_1.htm",
-   "note": "From an 8-K filing. Check the filing for the drug and indication."
-  },
   {
    "ticker": "AMGN",
    "company": "Amgen Inc",
@@ -893,8 +865,8 @@
    "indication": "",
    "date": "2027-02-28",
    "precision": "day",
-   "title": "tions (microcystic LMs). The FDA has assigned a Prescription Drug User Fee Act (PDUFA) target action date of February 28, 2027",
-   "source": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526435113/pvla-ex99_1.htm",
+   "title": "; Rapamycin and Grants Priority Review for Microcystic Lymphatic Malformations; PDUFA Target Action Date Set for February 28, 2027",
+   "source": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526448594/pvla-ex99_1.htm",
    "note": "From an 8-K filing. Check the filing for the drug and indication."
   },
   {
