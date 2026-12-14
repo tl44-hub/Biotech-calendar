@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T02:40:38.536007Z",
+ "updated": "2026-12-14T02:24:10.894599Z",
  "events": [
   {
    "ticker": "AMGN",
@@ -632,20 +632,6 @@
    "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
   },
   {
-   "ticker": "INSM",
-   "company": "INSMED Inc",
-   "type": "PDUFA",
-   "confirmed": true,
-   "stage": "FDA decision",
-   "drug": "",
-   "indication": "",
-   "date": "2027-01-28",
-   "precision": "day",
-   "title": "160;$124.4M&#160;&#160;+9%&#160;&#160;sNDA granted priority review by FDA, with PDUFA target action date of January 28, 2027",
-   "source": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126041097/ef20084500_ex99-2.htm",
-   "note": "From an 8-K filing. Check the filing for the drug and indication."
-  },
-  {
    "ticker": "PRAX",
    "company": "Praxis Precision Medicines, Inc.",
    "type": "PDUFA",
@@ -728,20 +714,6 @@
    "title": "Study of Sacituzumab Govitecan-hziy and Pembrolizumab Versus Treatment of Physician's Choice and Pembrolizumab in Patients With Previously Untreated, Locally Advanced Inoperable or Metastatic Triple-Negative Breast Cancer",
    "source": "https://clinicaltrials.gov/study/NCT05382286",
    "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
-  },
-  {
-   "ticker": "BBIO",
-   "company": "BridgeBio Pharma, Inc.",
-   "type": "PDUFA",
-   "confirmed": true,
-   "stage": "FDA decision",
-   "drug": "",
-   "indication": "",
-   "date": "2027-02-04",
-   "precision": "day",
-   "title": "ority Review U.S. launch upon FDA approval Oral infigratinib for achondroplasia PDUFA date set for February 4, 2027",
-   "source": "https://www.sec.gov/Archives/edgar/data/1743881/000174388126000033/bbio-20260930xex991.htm",
-   "note": "From an 8-K filing. Check the filing for the drug and indication."
   },
   {
    "ticker": "OCGN",
@@ -884,20 +856,6 @@
    "note": "From an 8-K filing. Check the filing for the drug and indication."
   },
   {
-   "ticker": "LGND",
-   "company": "LIGAND PHARMACEUTICALS INC",
-   "type": "PDUFA",
-   "confirmed": true,
-   "stage": "FDA decision",
-   "drug": "",
-   "indication": "",
-   "date": "2027-02-28",
-   "precision": "day",
-   "title": "microcystic LMs&#8221;). The FDA has assigned a Prescription Drug User Fee Act (PDUFA) target action date of February 28, 2027",
-   "source": "https://www.sec.gov/Archives/edgar/data/886163/000088616326000058/q32026earningsrelease_ex991.htm",
-   "note": "From an 8-K filing. Check the filing for the drug and indication."
-  },
-  {
    "ticker": "PFE",
    "company": "Pfizer Inc",
    "type": "Primary completion",
@@ -1036,20 +994,6 @@
    "title": "A Phase 3 Single-arm Study of UGN-104 for the Treatment of Low-grade Upper Tract Urothelial Cancer",
    "source": "https://clinicaltrials.gov/study/NCT06774131",
    "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
-  },
-  {
-   "ticker": "EXEL",
-   "company": "EXELIXIS, INC.",
-   "type": "PDUFA",
-   "confirmed": true,
-   "stage": "FDA decision",
-   "drug": "",
-   "indication": "",
-   "date": "2027-03-03",
-   "precision": "day",
-   "title": "4; ) for Previously Treated Metastatic CRC with Prescription Drug User Fee Act (PDUFA) Target Action Date of March 3, 2027",
-   "source": "https://www.sec.gov/Archives/edgar/data/939767/000093976726000114/exel20260930exhibit991.htm",
-   "note": "From an 8-K filing. Check the filing for the drug and indication."
   },
   {
    "ticker": "NTLA",
@@ -1778,20 +1722,6 @@
    "title": "Efficacy and Safety Studies of Frexalimab (SAR441344) in Adults With Relapsing Forms of Multiple Sclerosis",
    "source": "https://clinicaltrials.gov/study/NCT06141473",
    "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
-  },
-  {
-   "ticker": "BBIO",
-   "company": "BridgeBio Pharma, Inc.",
-   "type": "PDUFA",
-   "confirmed": true,
-   "stage": "FDA decision",
-   "drug": "",
-   "indication": "",
-   "date": "2027-05-08",
-   "precision": "day",
-   "title": "view&#59; MAA submitted to EMA U.S. launch upon FDA approval Encaleret for ADH1 PDUFA date set for May 8, 2027",
-   "source": "https://www.sec.gov/Archives/edgar/data/1743881/000174388126000033/bbio-20260930xex991.htm",
-   "note": "From an 8-K filing. Check the filing for the drug and indication."
   },
   {
    "ticker": "PFE",
