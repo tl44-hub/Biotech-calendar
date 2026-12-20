@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:45:43.540103Z",
+ "updated": "2026-12-20T16:01:20.872244Z",
  "events": [
   {
    "ticker": "CL",
@@ -1402,20 +1402,6 @@
    "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
   },
   {
-   "ticker": "RPRX",
-   "company": "Royalty Pharma plc",
-   "type": "PDUFA",
-   "confirmed": true,
-   "stage": "FDA decision",
-   "drug": "",
-   "indication": "",
-   "date": "2027-04-23",
-   "precision": "day",
-   "title": "-demand treatment of HAE attacks and assigned a Prescription Drug User Fee Act (PDUFA) date of April 23, 2027",
-   "source": "https://www.sec.gov/Archives/edgar/data/1802768/000180276826000026/rprx-20260930rpplcpressxre.htm",
-   "note": "From an 8-K filing. Check the filing for the drug and indication."
-  },
-  {
    "ticker": "PFE",
    "company": "Pfizer Inc",
    "type": "Primary completion",
@@ -1696,20 +1682,6 @@
    "note": "From an 8-K filing. Check the filing for the drug and indication."
   },
   {
-   "ticker": "RPRX",
-   "company": "Royalty Pharma plc",
-   "type": "PDUFA",
-   "confirmed": true,
-   "stage": "FDA decision",
-   "drug": "",
-   "indication": "",
-   "date": "2027-05-27",
-   "precision": "day",
-   "title": "for the treatment of immunoglobulin G4-related disease (IgG4-RD) and assigned a PDUFA target action date of May 27, 2027",
-   "source": "https://www.sec.gov/Archives/edgar/data/1802768/000180276826000026/rprx-20260930rpplcpressxre.htm",
-   "note": "From an 8-K filing. Check the filing for the drug and indication."
-  },
-  {
    "ticker": "AZN",
    "company": "Astrazeneca Plc",
    "type": "Primary completion",
@@ -1976,20 +1948,6 @@
    "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
   },
   {
-   "ticker": "URGN",
-   "company": "UroGen Pharma Ltd.",
-   "type": "PDUFA",
-   "confirmed": true,
-   "stage": "FDA decision",
-   "drug": "",
-   "indication": "",
-   "date": "2027-06-14",
-   "precision": "day",
-   "title": "NDA for UGN-103 (next-generation novel mitomycin-based formulation) for review; PDUFA goal date set for June 14, 2027",
-   "source": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926034769/ex_1036873.htm",
-   "note": "From an 8-K filing. Check the filing for the drug and indication."
-  },
-  {
    "ticker": "KYTX",
    "company": "Kyverna Therapeutics, Inc.",
    "type": "PDUFA",
@@ -2015,6 +1973,20 @@
    "precision": "day",
    "title": "Home Self-administration of Maridebart Cafraglutide With Autoinjector in Adults Living With Obesity or Overweight",
    "source": "https://clinicaltrials.gov/study/NCT07871409",
+   "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
+  },
+  {
+   "ticker": "REGN",
+   "company": "Regeneron Pharmaceuticals, Inc.",
+   "type": "Primary completion",
+   "confirmed": false,
+   "stage": "Phase 3",
+   "drug": "Mibavademab",
+   "indication": "Monogenic Obesity",
+   "date": "2027-06-18",
+   "precision": "day",
+   "title": "A Study Evaluating Mibavademab Treatment of Obesity Due to Leptin (LEP) Gene Mutations in Children, Adolescents and Adults",
+   "source": "https://clinicaltrials.gov/study/NCT07220772",
    "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
   },
   {
