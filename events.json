@@ -1,34 +1,6 @@
 {
- "updated": "2026-12-23T17:48:16.072329Z",
+ "updated": "2026-12-24T17:36:40.409662Z",
  "events": [
-  {
-   "ticker": "CL",
-   "company": "Colgate Palmolive Co",
-   "type": "Primary completion",
-   "confirmed": false,
-   "stage": "Phase 3",
-   "drug": "Fluoride toothpaste containing 750 ppm MFP in a Dical base, Fluoride toothpaste containing 1450 ppm MFP in a Dical base",
-   "indication": "Remineralization, Enamel Lesions",
-   "date": "2026-12-23",
-   "precision": "day",
-   "title": "Clinical Study to Evaluate Remineralization Using an in Situ Model.",
-   "source": "https://clinicaltrials.gov/study/NCT07625670",
-   "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
-  },
-  {
-   "ticker": "AZN",
-   "company": "Astrazeneca Plc",
-   "type": "Primary completion",
-   "confirmed": false,
-   "stage": "Phase 3",
-   "drug": "Benralizumab, Placebo",
-   "indication": "Asthma",
-   "date": "2026-12-23",
-   "precision": "day",
-   "title": "A Multicentre, Randomised, Double-blind, Parallel Group, Placebo-controlled, Time-to-first Asthma Exacerbation Phase III Efficacy and Safety Study of Benralizumab in Paediatric Patients With Severe Eosinophilic Asthma",
-   "source": "https://clinicaltrials.gov/study/NCT05692180",
-   "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
-  },
   {
    "ticker": "INCY",
    "company": "Incyte Corp",
@@ -42,20 +14,6 @@
    "title": "A Study to Evaluate the Long-Term Safety and Efficacy of Povorcitinib in Participants With Moderate to Severe Hidradenitis Suppurativa",
    "source": "https://clinicaltrials.gov/study/NCT06212999",
    "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
-  },
-  {
-   "ticker": "PRAX",
-   "company": "Praxis Precision Medicines, Inc.",
-   "type": "PDUFA",
-   "confirmed": true,
-   "stage": "FDA decision",
-   "drug": "",
-   "indication": "",
-   "date": "2026-12-27",
-   "precision": "day",
-   "title": "d Reports Third Quarter 2026 Financial Results FDA reviews of relutrigine, with PDUFA target action date of December 27, 2026",
-   "source": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000086/praxisq32026pr.htm",
-   "note": "From an 8-K filing. Check the filing for the drug and indication."
   },
   {
    "ticker": "SVA",
@@ -576,20 +534,6 @@
    "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
   },
   {
-   "ticker": "PRAX",
-   "company": "Praxis Precision Medicines, Inc.",
-   "type": "PDUFA",
-   "confirmed": true,
-   "stage": "FDA decision",
-   "drug": "",
-   "indication": "",
-   "date": "2027-01-29",
-   "precision": "day",
-   "title": "ith PDUFA target action date of December 27, 2026, and ulixacaltamide HCI, with PDUFA target action date of January 29, 2027",
-   "source": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000086/praxisq32026pr.htm",
-   "note": "From an 8-K filing. Check the filing for the drug and indication."
-  },
-  {
    "ticker": "PFE",
    "company": "Pfizer Inc",
    "type": "Primary completion",
@@ -770,20 +714,6 @@
    "title": "A 26-Wk Study to Assess Safety & Efficacy of Tenapanor for T/t of Chronic Idiopathic Constipation in Adults",
    "source": "https://clinicaltrials.gov/study/NCT07382167",
    "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
-  },
-  {
-   "ticker": "PVLA",
-   "company": "PALVELLA THERAPEUTICS, INC.",
-   "type": "PDUFA",
-   "confirmed": true,
-   "stage": "FDA decision",
-   "drug": "",
-   "indication": "",
-   "date": "2027-02-28",
-   "precision": "day",
-   "title": "#160; Subject to potential FDA approval in microcystic lymphatic malformations (PDUFA target action date of February 28, 2027",
-   "source": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526496727/pvla-ex99_1.htm",
-   "note": "From an 8-K filing. Check the filing for the drug and indication."
   },
   {
    "ticker": "PFE",
@@ -996,20 +926,6 @@
    "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
   },
   {
-   "ticker": "UNCY",
-   "company": "Unicycive Therapeutics, Inc.",
-   "type": "PDUFA",
-   "confirmed": true,
-   "stage": "FDA decision",
-   "drug": "",
-   "indication": "",
-   "date": "2027-03-25",
-   "precision": "day",
-   "title": "and Drug Administration (FDA), with an assigned Prescription Drug User Fee Act (PDUFA) date of March 25, 2027",
-   "source": "https://www.sec.gov/Archives/edgar/data/1766140/000121390026120261/ea031236501ex99-1.htm",
-   "note": "From an 8-K filing. Check the filing for the drug and indication."
-  },
-  {
    "ticker": "SNYNF",
    "company": "Sanofi",
    "type": "Primary completion",
@@ -1022,20 +938,6 @@
    "title": "A Study to Test a Medicine (Fitusiran) Injected Under the Skin for Preventing Bleeding Episodes in Male Adolescent or Adult Participants With Severe Hemophilia",
    "source": "https://clinicaltrials.gov/study/NCT05662319",
    "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
-  },
-  {
-   "ticker": "ATRA",
-   "company": "Atara Biotherapeutics, Inc.",
-   "type": "PDUFA",
-   "confirmed": true,
-   "stage": "FDA decision",
-   "drug": "",
-   "indication": "",
-   "date": "2027-03-31",
-   "precision": "day",
-   "title": "2026 Financial Results and Operational Progress Prescription Drug User Fee Act (PDUFA) Target Action Date of March 31, 2027",
-   "source": "https://www.sec.gov/Archives/edgar/data/1604464/000110465926125171/tmb-ex99d1.htm",
-   "note": "From an 8-K filing. Check the filing for the drug and indication."
   },
   {
    "ticker": "AMRX",
@@ -1386,20 +1288,6 @@
    "title": "Efficacy and Safety of Maridebart Cafraglutide in Adult Participants in Japan Who Have Obesity Disease",
    "source": "https://clinicaltrials.gov/study/NCT06987695",
    "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
-  },
-  {
-   "ticker": "IMNM",
-   "company": "Immunome Inc.",
-   "type": "PDUFA",
-   "confirmed": true,
-   "stage": "FDA decision",
-   "drug": "",
-   "indication": "",
-   "date": "2027-04-28",
-   "precision": "day",
-   "title": "ial Results and Provides Business Update November 9, 2026 &#x2022; Varegacestat PDUFA target action date of April 28, 2027",
-   "source": "https://www.sec.gov/Archives/edgar/data/1472012/000119312526453556/imnm-ex99_1.htm",
-   "note": "From an 8-K filing. Check the filing for the drug and indication."
   },
   {
    "ticker": "ISRG",
@@ -1878,20 +1766,6 @@
    "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
   },
   {
-   "ticker": "CLNN",
-   "company": "Clene Inc.",
-   "type": "PDUFA",
-   "confirmed": true,
-   "stage": "FDA decision",
-   "drug": "",
-   "indication": "",
-   "date": "2027-06-09",
-   "precision": "day",
-   "title": " the application Priority Review and assigned a Prescription Drug User Fee Act (PDUFA) target action date of June 9, 2027",
-   "source": "https://www.sec.gov/Archives/edgar/data/1822791/000143774926040534/ex_1061035.htm",
-   "note": "From an 8-K filing. Check the filing for the drug and indication."
-  },
-  {
    "ticker": "VRTX",
    "company": "Vertex Pharmaceuticals Inc / Ma",
    "type": "Primary completion",
@@ -1904,20 +1778,6 @@
    "title": "Evaluation of Efficacy and Safety of a Single Dose of CTX001 in Participants With Transfusion-Dependent \u03b2-Thalassemia and Severe Sickle Cell Disease",
    "source": "https://clinicaltrials.gov/study/NCT05477563",
    "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
-  },
-  {
-   "ticker": "KYTX",
-   "company": "Kyverna Therapeutics, Inc.",
-   "type": "PDUFA",
-   "confirmed": true,
-   "stage": "FDA decision",
-   "drug": "",
-   "indication": "",
-   "date": "2027-06-15",
-   "precision": "day",
-   "title": "ceptance and Priority Review of BLA for Miv-cel in Stiff Person Syndrome &#160; PDUFA target action date set for June 15, 2027",
-   "source": "https://www.sec.gov/Archives/edgar/data/1994702/000119312526496751/kytx-ex99_1.htm",
-   "note": "From an 8-K filing. Check the filing for the drug and indication."
   },
   {
    "ticker": "AMGN",
@@ -1946,20 +1806,6 @@
    "title": "A Study Evaluating Mibavademab Treatment of Obesity Due to Leptin (LEP) Gene Mutations in Children, Adolescents and Adults",
    "source": "https://clinicaltrials.gov/study/NCT07220772",
    "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
-  },
-  {
-   "ticker": "GOSS",
-   "company": "Gossamer Bio, Inc.",
-   "type": "PDUFA",
-   "confirmed": true,
-   "stage": "FDA decision",
-   "drug": "",
-   "indication": "",
-   "date": "2027-09-17",
-   "precision": "day",
-   "title": "ted a standard review. The FDA has set a Prescription Drug User Fee Act (&#8220;PDUFA&#8221;) target action date of September 17, 2027",
-   "source": "https://www.sec.gov/Archives/edgar/data/1728117/000172811726000129/goss-20261130.htm",
-   "note": "From an 8-K filing. Check the filing for the drug and indication."
   }
  ]
 }
