@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:40:53.078513Z",
+ "updated": "2026-12-30T23:12:46.554097Z",
  "events": [
   {
    "ticker": "RNAC",
@@ -1876,6 +1876,34 @@
    "title": "Open-label Study to Assess Reduction of Background Asthma Medication While Sustaining Asthma Control and Clinical Remission With Tezepelumab in Patients 12-80yrs With Severe Asthma.",
    "source": "https://clinicaltrials.gov/study/NCT06473779",
    "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
+  },
+  {
+   "ticker": "CELG-RI",
+   "company": "Bristol Myers Squibb Co",
+   "type": "Primary completion",
+   "confirmed": false,
+   "stage": "Phase 3",
+   "drug": "Xanomeline/Trospium Chloride, Placebo",
+   "indication": "Mania, Bipolar Disorder",
+   "date": "2027-06-28",
+   "precision": "day",
+   "title": "A Study to Evaluate the Efficacy and Safety of Adjunctive KarXT for the Treatment of Mania, With or Without Mixed Features, in Participants With Bipolar-I Disorder Taking Lithium, Valproate, or Lamotrigine",
+   "source": "https://clinicaltrials.gov/study/NCT07140913",
+   "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
+  },
+  {
+   "ticker": "BFRI",
+   "company": "Biofrontera Inc.",
+   "type": "PDUFA",
+   "confirmed": true,
+   "stage": "FDA decision",
+   "drug": "",
+   "indication": "",
+   "date": "2027-08-05",
+   "precision": "day",
+   "title": "ild-to-moderate actinic keratoses (AK) on the extremities, neck and trunk has a PDUFA target action date of August 5, 2027",
+   "source": "https://www.sec.gov/Archives/edgar/data/1858685/000149315226058715/ex99-1.htm",
+   "note": "From an 8-K filing. Check the filing for the drug and indication."
   },
   {
    "ticker": "GOSS",
