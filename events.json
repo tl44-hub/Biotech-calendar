@@ -1,34 +1,6 @@
 {
- "updated": "2026-12-30T23:12:46.554097Z",
+ "updated": "2026-12-31T18:33:33.050720Z",
  "events": [
-  {
-   "ticker": "RNAC",
-   "company": "Cartesian Therapeutics, Inc.",
-   "type": "Primary completion",
-   "confirmed": false,
-   "stage": "Phase 3",
-   "drug": "Decartes-08, Placebo Drug",
-   "indication": "Myasthaenia Gravis",
-   "date": "2026-12-30",
-   "precision": "day",
-   "title": "Investigating an mRNA CAR T-cell Therapy, Known as Descartes-08, as a Potential Approach to Treat Myasthenia Gravis",
-   "source": "https://clinicaltrials.gov/study/NCT06799247",
-   "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
-  },
-  {
-   "ticker": "SVA",
-   "company": "Sinovac Biotech Ltd",
-   "type": "Primary completion",
-   "confirmed": false,
-   "stage": "Phase 3",
-   "drug": "Rabies Vaccine (Serum-free Vero Cell), Freeze-dried, Verorab\u00ae",
-   "indication": "Rabies",
-   "date": "2026-12-30",
-   "precision": "day",
-   "title": "Immunogenicity and Safety of Rabies Vaccine (Serum-free Vero Cell) in a Pre-exposure Prophylaxis Regimen",
-   "source": "https://clinicaltrials.gov/study/NCT07055295",
-   "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
-  },
   {
    "ticker": "AZN",
    "company": "Astrazeneca Plc",
@@ -702,20 +674,6 @@
    "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
   },
   {
-   "ticker": "PVLA",
-   "company": "PALVELLA THERAPEUTICS, INC.",
-   "type": "PDUFA",
-   "confirmed": true,
-   "stage": "FDA decision",
-   "drug": "",
-   "indication": "",
-   "date": "2027-02-28",
-   "precision": "day",
-   "title": "#160; Subject to potential FDA approval in microcystic lymphatic malformations (PDUFA target action date of February 28, 2027",
-   "source": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526496727/pvla-ex99_1.htm",
-   "note": "From an 8-K filing. Check the filing for the drug and indication."
-  },
-  {
    "ticker": "PFE",
    "company": "Pfizer Inc",
    "type": "Primary completion",
@@ -938,20 +896,6 @@
    "title": "A Study With Combinations of Anti-LAG-3 and Anti-PD-1 Antibodies in Adult Participants With Advanced or Metastatic Melanoma (Harmony Head-to-Head)",
    "source": "https://clinicaltrials.gov/study/NCT06246916",
    "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
-  },
-  {
-   "ticker": "UNCY",
-   "company": "Unicycive Therapeutics, Inc.",
-   "type": "PDUFA",
-   "confirmed": true,
-   "stage": "FDA decision",
-   "drug": "",
-   "indication": "",
-   "date": "2027-03-25",
-   "precision": "day",
-   "title": "and Drug Administration (FDA), with an assigned Prescription Drug User Fee Act (PDUFA) date of March 25, 2027",
-   "source": "https://www.sec.gov/Archives/edgar/data/1766140/000121390026120261/ea031236501ex99-1.htm",
-   "note": "From an 8-K filing. Check the filing for the drug and indication."
   },
   {
    "ticker": "SNYNF",
@@ -1794,20 +1738,6 @@
    "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
   },
   {
-   "ticker": "CLNN",
-   "company": "Clene Inc.",
-   "type": "PDUFA",
-   "confirmed": true,
-   "stage": "FDA decision",
-   "drug": "",
-   "indication": "",
-   "date": "2027-06-09",
-   "precision": "day",
-   "title": " the application Priority Review and assigned a Prescription Drug User Fee Act (PDUFA) target action date of June 9, 2027",
-   "source": "https://www.sec.gov/Archives/edgar/data/1822791/000143774926040534/ex_1061035.htm",
-   "note": "From an 8-K filing. Check the filing for the drug and indication."
-  },
-  {
    "ticker": "VRTX",
    "company": "Vertex Pharmaceuticals Inc / Ma",
    "type": "Primary completion",
@@ -1820,20 +1750,6 @@
    "title": "Evaluation of Efficacy and Safety of a Single Dose of CTX001 in Participants With Transfusion-Dependent \u03b2-Thalassemia and Severe Sickle Cell Disease",
    "source": "https://clinicaltrials.gov/study/NCT05477563",
    "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
-  },
-  {
-   "ticker": "KYTX",
-   "company": "Kyverna Therapeutics, Inc.",
-   "type": "PDUFA",
-   "confirmed": true,
-   "stage": "FDA decision",
-   "drug": "",
-   "indication": "",
-   "date": "2027-06-15",
-   "precision": "day",
-   "title": "ceptance and Priority Review of BLA for Miv-cel in Stiff Person Syndrome &#160; PDUFA target action date set for June 15, 2027",
-   "source": "https://www.sec.gov/Archives/edgar/data/1994702/000119312526496751/kytx-ex99_1.htm",
-   "note": "From an 8-K filing. Check the filing for the drug and indication."
   },
   {
    "ticker": "AMGN",
@@ -1890,34 +1806,6 @@
    "title": "A Study to Evaluate the Efficacy and Safety of Adjunctive KarXT for the Treatment of Mania, With or Without Mixed Features, in Participants With Bipolar-I Disorder Taking Lithium, Valproate, or Lamotrigine",
    "source": "https://clinicaltrials.gov/study/NCT07140913",
    "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
-  },
-  {
-   "ticker": "BFRI",
-   "company": "Biofrontera Inc.",
-   "type": "PDUFA",
-   "confirmed": true,
-   "stage": "FDA decision",
-   "drug": "",
-   "indication": "",
-   "date": "2027-08-05",
-   "precision": "day",
-   "title": "ild-to-moderate actinic keratoses (AK) on the extremities, neck and trunk has a PDUFA target action date of August 5, 2027",
-   "source": "https://www.sec.gov/Archives/edgar/data/1858685/000149315226058715/ex99-1.htm",
-   "note": "From an 8-K filing. Check the filing for the drug and indication."
-  },
-  {
-   "ticker": "GOSS",
-   "company": "Gossamer Bio, Inc.",
-   "type": "PDUFA",
-   "confirmed": true,
-   "stage": "FDA decision",
-   "drug": "",
-   "indication": "",
-   "date": "2027-09-17",
-   "precision": "day",
-   "title": "ted a standard review. The FDA has set a Prescription Drug User Fee Act (&#8220;PDUFA&#8221;) target action date of September 17, 2027",
-   "source": "https://www.sec.gov/Archives/edgar/data/1728117/000172811726000129/goss-20261130.htm",
-   "note": "From an 8-K filing. Check the filing for the drug and indication."
   }
  ]
 }
