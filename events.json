@@ -1,90 +1,6 @@
 {
- "updated": "2026-12-31T18:33:33.050720Z",
+ "updated": "2027-01-01T18:47:19.674369Z",
  "events": [
-  {
-   "ticker": "AZN",
-   "company": "Astrazeneca Plc",
-   "type": "Primary completion",
-   "confirmed": false,
-   "stage": "Phase 3",
-   "drug": "Durvalumab",
-   "indication": "Cancer",
-   "date": "2026-12-31",
-   "precision": "day",
-   "title": "Roll Over StudY for Patients Who Have Completed a Previous Oncology Study With Durvalumab",
-   "source": "https://clinicaltrials.gov/study/NCT05303532",
-   "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
-  },
-  {
-   "ticker": "PFE",
-   "company": "Pfizer Inc",
-   "type": "Primary completion",
-   "confirmed": false,
-   "stage": "Phase 3",
-   "drug": "Avelumab, Lorlatanib",
-   "indication": "Advanced Malignancies, NSCLC",
-   "date": "2026-12-31",
-   "precision": "day",
-   "title": "Continued Access Study for Participants Deriving Benefit in Pfizer-Sponsored Avelumab Parent Studies That Are Closing",
-   "source": "https://clinicaltrials.gov/study/NCT05059522",
-   "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
-  },
-  {
-   "ticker": "SKBBY",
-   "company": "Sichuan Kelun-Biotech Biopharmaceutical Co., Ltd./Adr",
-   "type": "Primary completion",
-   "confirmed": false,
-   "stage": "Phase 3",
-   "drug": "SKB264, Eribulin",
-   "indication": "Metastatic Breast Cancer",
-   "date": "2026-12-31",
-   "precision": "day",
-   "title": "Study of SKB264 for Locally Advanced, Recurrent or Metastatic HR+/HER2- Breast Cancer",
-   "source": "https://clinicaltrials.gov/study/NCT06081959",
-   "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
-  },
-  {
-   "ticker": "PLYX",
-   "company": "Polaryx Therapeutics, Inc.",
-   "type": "Primary completion",
-   "confirmed": false,
-   "stage": "Phase 3",
-   "drug": "PLX-200, Placebo",
-   "indication": "Juvenile Neuronal Ceroid Lipofuscinosis",
-   "date": "2026-12-31",
-   "precision": "day",
-   "title": "Safety, Tolerability, and Efficacy of PLX-200 in Patients With CLN3",
-   "source": "https://clinicaltrials.gov/study/NCT04637282",
-   "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
-  },
-  {
-   "ticker": "BEIGF",
-   "company": "Beone Medicines Ltd.",
-   "type": "Primary completion",
-   "confirmed": false,
-   "stage": "Phase 3",
-   "drug": "Zanubrutinib, Tislelizumab",
-   "indication": "B-cell Malignancies",
-   "date": "2026-12-31",
-   "precision": "day",
-   "title": "A Study to Evaluate Long-term Safety of Zanubrutinib Regimens in Participants With B-Cell Malignancies Who Participated in BeiGene Parent Studies of Zanubrutinib",
-   "source": "https://clinicaltrials.gov/study/NCT04170283",
-   "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
-  },
-  {
-   "ticker": "INSM",
-   "company": "Insmed Inc",
-   "type": "Primary completion",
-   "confirmed": false,
-   "stage": "Phase 3",
-   "drug": "Treprostinil Palmitil, Placebo",
-   "indication": "Pulmonary Arterial Hypertension",
-   "date": "2026-12-31",
-   "precision": "day",
-   "title": "An Extension Study of Treprostinil Palmitil Inhalation Powder (TPIP) for Pulmonary Arterial Hypertension (PAH)",
-   "source": "https://clinicaltrials.gov/study/NCT05649748",
-   "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
-  },
   {
    "ticker": "PRAX",
    "company": "Praxis Precision Medicines, Inc.",
@@ -268,7 +184,7 @@
    "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
   },
   {
-   "ticker": "SNYNF",
+   "ticker": "SNY",
    "company": "Sanofi",
    "type": "Primary completion",
    "confirmed": false,
@@ -394,7 +310,7 @@
    "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
   },
   {
-   "ticker": "SNYNF",
+   "ticker": "SNY",
    "company": "Sanofi",
    "type": "Primary completion",
    "confirmed": false,
@@ -576,7 +492,7 @@
    "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
   },
   {
-   "ticker": "SNYNF",
+   "ticker": "SNY",
    "company": "Sanofi",
    "type": "Primary completion",
    "confirmed": false,
@@ -898,7 +814,7 @@
    "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
   },
   {
-   "ticker": "SNYNF",
+   "ticker": "SNY",
    "company": "Sanofi",
    "type": "Primary completion",
    "confirmed": false,
@@ -1122,7 +1038,7 @@
    "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
   },
   {
-   "ticker": "SNYNF",
+   "ticker": "SNY",
    "company": "Sanofi",
    "type": "Primary completion",
    "confirmed": false,
@@ -1430,7 +1346,7 @@
    "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
   },
   {
-   "ticker": "SNYNF",
+   "ticker": "SNY",
    "company": "Sanofi",
    "type": "Primary completion",
    "confirmed": false,
@@ -1696,7 +1612,7 @@
    "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
   },
   {
-   "ticker": "SNYNF",
+   "ticker": "SNY",
    "company": "Sanofi",
    "type": "Primary completion",
    "confirmed": false,
@@ -1724,7 +1640,7 @@
    "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
   },
   {
-   "ticker": "SNYNF",
+   "ticker": "SNY",
    "company": "Sanofi",
    "type": "Primary completion",
    "confirmed": false,
@@ -1805,6 +1721,146 @@
    "precision": "day",
    "title": "A Study to Evaluate the Efficacy and Safety of Adjunctive KarXT for the Treatment of Mania, With or Without Mixed Features, in Participants With Bipolar-I Disorder Taking Lithium, Valproate, or Lamotrigine",
    "source": "https://clinicaltrials.gov/study/NCT07140913",
+   "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
+  },
+  {
+   "ticker": "AZN",
+   "company": "Astrazeneca Plc",
+   "type": "Primary completion",
+   "confirmed": false,
+   "stage": "Phase 3",
+   "drug": "Durvalumab, Placebo",
+   "indication": "Esophageal Squamous Cell Carcinoma",
+   "date": "2027-06-30",
+   "precision": "day",
+   "title": "Study of Durvalumab Versus Placebo in Combination With Definitive Chemoradiation Therapy in Patient With ESCC",
+   "source": "https://clinicaltrials.gov/study/NCT04550260",
+   "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
+  },
+  {
+   "ticker": "RLMD",
+   "company": "Relmada Therapeutics, Inc.",
+   "type": "Primary completion",
+   "confirmed": false,
+   "stage": "Phase 3",
+   "drug": "NDV-01 (sustained-release gemcitabine-docetaxel)",
+   "indication": "Bladder (Urothelial, Transitional Cell) Cancer, Bladder (Urothelial, Transitional Cell) Cancer Superficial (Non-Invasive)",
+   "date": "2027-06-30",
+   "precision": "day",
+   "title": "A Study of NDV-01 as an Intravesical Administration to Patients With BCG-Unresponsive Non-Muscle Invasive Bladder Cancer (NMIBC), Refractory to First-line Therapy",
+   "source": "https://clinicaltrials.gov/study/NCT07342517",
+   "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
+  },
+  {
+   "ticker": "QNRX",
+   "company": "Quoin Pharmaceuticals Ltd.",
+   "type": "Primary completion",
+   "confirmed": false,
+   "stage": "Phase 3",
+   "drug": "QRX003, 4% Lotion",
+   "indication": "Netherton Syndrome",
+   "date": "2027-06-30",
+   "precision": "day",
+   "title": "Clinical Study of QRX003 Lotion in Subjects With Netherton Syndrome",
+   "source": "https://clinicaltrials.gov/study/NCT06953466",
+   "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
+  },
+  {
+   "ticker": "AMGN",
+   "company": "Amgen Inc",
+   "type": "Primary completion",
+   "confirmed": false,
+   "stage": "Phase 3",
+   "drug": "Etelcalcetide",
+   "indication": "Secondary Hyperparathyroidism",
+   "date": "2027-06-30",
+   "precision": "day",
+   "title": "A Phase 3 Study of Etelcalcetide in Children With Secondary Hyperparathyroidism Receiving Hemodialysis",
+   "source": "https://clinicaltrials.gov/study/NCT03969329",
+   "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
+  },
+  {
+   "ticker": "PFE",
+   "company": "Pfizer Inc",
+   "type": "Primary completion",
+   "confirmed": false,
+   "stage": "Phase 3",
+   "drug": "Vepdegestrant (ARV-471/PF-07850327), Palbociclib",
+   "indication": "Breast Cancer",
+   "date": "2027-06-30",
+   "precision": "day",
+   "title": "Vepdegestrant (ARV-471/PF-07850327) + Palbociclib vs Letrozole + Palbociclib in ER(+)/HER2(-) Advanced Breast Cancer",
+   "source": "https://clinicaltrials.gov/study/NCT05909397",
+   "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
+  },
+  {
+   "ticker": "CRDL",
+   "company": "Cardiol Therapeutics Inc.",
+   "type": "Primary completion",
+   "confirmed": false,
+   "stage": "Phase 3",
+   "drug": "CardiolRx",
+   "indication": "Recurrent Pericarditis",
+   "date": "2027-06-30",
+   "precision": "day",
+   "title": "CardiolRx in Recurrent Pericarditis (MAVERIC Phase-3)",
+   "source": "https://clinicaltrials.gov/study/NCT06708299",
+   "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
+  },
+  {
+   "ticker": "MIRM",
+   "company": "Mirum Pharmaceuticals, Inc.",
+   "type": "Primary completion",
+   "confirmed": false,
+   "stage": "Phase 3",
+   "drug": "Brelovitug 300 mg, Bulevirtide 2 mg and Brelovitug - 300 mg",
+   "indication": "Chronic Hepatitis D Infection",
+   "date": "2027-06-30",
+   "precision": "day",
+   "title": "A Trial Evaluating Brelovitug (BJT-778) vs Bulevirtide for the Treatment of Chronic Hepatitis Delta Infection (AZURE-2)",
+   "source": "https://clinicaltrials.gov/study/NCT07200908",
+   "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
+  },
+  {
+   "ticker": "QNRX",
+   "company": "Quoin Pharmaceuticals Ltd.",
+   "type": "Primary completion",
+   "confirmed": false,
+   "stage": "Phase 3",
+   "drug": "QRX003, 4% Lotion",
+   "indication": "Netherton Syndrome",
+   "date": "2027-06-30",
+   "precision": "day",
+   "title": "Open Label, Safety and Efficacy Study of QRX003 Lotion in Subjects With Netherton Syndrome",
+   "source": "https://clinicaltrials.gov/study/NCT05789056",
+   "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
+  },
+  {
+   "ticker": "AMGN",
+   "company": "Amgen Inc",
+   "type": "Primary completion",
+   "confirmed": false,
+   "stage": "Phase 3",
+   "drug": "Sotorasib, Pembrolizumab",
+   "indication": "Non-Small Cell Lung Cancer (NSCLC)",
+   "date": "2027-06-30",
+   "precision": "day",
+   "title": "A Study Evaluating Sotorasib Platinum Doublet Combination Versus Pembrolizumab Platinum Doublet Combination as a Front-Line Therapy in Participants With Stage IV or Advanced Stage IIIB/C Nonsquamous Non-Small Cell Lung Cancers (CodeBreaK 202)",
+   "source": "https://clinicaltrials.gov/study/NCT05920356",
+   "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
+  },
+  {
+   "ticker": "BLTE",
+   "company": "Belite Bio, Inc",
+   "type": "Primary completion",
+   "confirmed": false,
+   "stage": "Phase 3",
+   "drug": "Tinlarebant, Placebo",
+   "indication": "Geographic Atrophy",
+   "date": "2027-06-30",
+   "precision": "day",
+   "title": "Phase 3, Randomized, Placebo-Controlled Study of Tinlarebant to Explore Safety and Efficacy in Geographic Atrophy",
+   "source": "https://clinicaltrials.gov/study/NCT05949593",
    "note": "Estimate only: when data collection is scheduled to end. Not an announcement date."
   }
  ]
